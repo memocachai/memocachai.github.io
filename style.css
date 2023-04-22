@@ -5,14 +5,14 @@ body {
 div {
   width:80%; background-color:black; color:#E61C85; margin:auto;
 }
-h1 {
-  text-align:center;
-}
 footer {
   background-color:#7E20A7; color:#CE74F5; margin:auto;
 }
 img {
   width:30px; height:auto;
+}
+h1 {
+  text-align:center;
 }
 .a {
   color:blue;
