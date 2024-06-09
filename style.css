@@ -1,5 +1,5 @@
 body {
-  font-family: Comic Sans MS;
+  font-family: Luminari;
   background-image: url(https://cdn.glitch.me/1cd11377-5e43-4a14-8722-45e1f46fb65e/Celebration_Time_Black.jpg?v=1639955743756);
 }
 div {
@@ -36,7 +36,10 @@ h1 {
  color:#fe8217
 }
 .sam {
-  color:#E61C85
+  color:#E61C85; text-align: center;
 }
 li:before {
-content: '\2605'; margin-left: -20px; margin-right: 10px; } 
+content: '\2606'; margin-left: -20px; margin-right: 10px; } 
+li {
+  
+}
