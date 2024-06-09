@@ -38,3 +38,5 @@ h1 {
 .sam {
   color:#E61C85
 }
+li:before {
+content: '\2605'; margin-left: -20px; margin-right: 10px; } 
